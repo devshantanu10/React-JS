@@ -2,8 +2,8 @@ import UserGreeting from "./UserGreetings";
 
 function App(){
     return(
-        <UserGreeting isLoggedIn={false} username="Shantanu"/>
+        <UserGreeting isLoggedIn={true} username="Shantanu"/>
     )
 }
 
-export default App
+export default App ;

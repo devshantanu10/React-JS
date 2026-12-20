@@ -1,14 +1,16 @@
-function UserGreeting(props){
+function UserGreeting(props) {
+    
+  const welcomemessage = 
+    <h2 className="welcome-message">welcome {props.username}</h2>
+  
 
 
-    if(props.isLoggedIn){
-        return <h2>Welcome{props.username}</h2>
-    }
-    else{
-        return <h2>please login to continue</h2>
-    }
-
-}
+  const login= <h2 className="login">Please login to continue </h2>
 
 
-export default UserGreeting
+  return(props.isLoggedIn ? welcomemessage : login);
+
+  
+};
+
+export default UserGreeting;
