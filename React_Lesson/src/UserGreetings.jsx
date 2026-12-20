@@ -1,11 +1,13 @@
-
 import PropTypes from 'prop-types';
 
-function UserGreeting(props) {
+function UserGreeting({
+  isLoggedIn = false,
+  username = "Guest"
+}) {
 
   const welcomeMessage =
     <h2 className="welcome-message">
-      Welcome {props.username}
+      Welcome {username}
     </h2>;
 
   const login =
@@ -13,17 +15,12 @@ function UserGreeting(props) {
       Please login to continue
     </h2>;
 
-  return props.isLoggedIn ? welcomeMessage : login;
+  return isLoggedIn ? welcomeMessage : login;
 }
 
 UserGreeting.propTypes = {
   isLoggedIn: PropTypes.bool,
   username: PropTypes.string
-};
-
-UserGreeting.defaultProps = {
-  isLoggedIn: false,
-  username: 'guest'
 };
 
 export default UserGreeting;
