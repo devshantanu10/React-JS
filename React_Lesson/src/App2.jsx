@@ -1,8 +1,14 @@
+
+
+
 import UserGreeting from "./UserGreetings";
+
+
+
 
 function App(){
     return(
-        <UserGreeting isLoggedIn={true} username="Shantanu"/>
+        <UserGreeting isLoggedIn={true} />
     )
 }
 
